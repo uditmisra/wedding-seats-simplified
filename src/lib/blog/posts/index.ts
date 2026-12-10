@@ -1,4 +1,5 @@
 import type { BlogPost } from "../types";
+import { post as post84 } from "./country-house-wedding-seating";
 import { post as post83 } from "./wedding-meal-choices-seating-chart";
 import { post as post82 } from "./brewery-wedding-seating-chart";
 import { post as post81 } from "./wedding-rsvp-no-response";
@@ -85,6 +86,7 @@ import { post as post41 } from "./table-numbers-vs-table-names";
 
 // Most-recent first
 const posts: BlogPost[] = [
+  post84,
   post83,
   post82,
   post81,
